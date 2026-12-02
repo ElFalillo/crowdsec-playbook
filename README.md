@@ -14,8 +14,7 @@ Guía práctica para entender, instalar y probar CrowdSec en un laboratorio Prox
 8. [Comandos favoritos](#comandos-favoritos)
 9. [Problemas frecuentes y soluciones](#problemas-frecuentes-y-soluciones)
 10. [Recomendaciones para producción](#recomendaciones-para-producción)
-11. [Limpieza](#limpieza)
-12. [Fuentes](#fuentes)
+11. [Fuentes](#fuentes)
 
 ---
 
